@@ -41,7 +41,6 @@ A modern, efficient to-do list application built with Next.js, React, and Tailwi
 
 ## Project Structure
 
-\`\`\`
 my-tasks/
 ├── app/
 │   ├── layout.tsx        # Root layout with metadata and fonts
@@ -55,7 +54,7 @@ my-tasks/
 ├── package.json          # Dependencies
 ├── tsconfig.json         # TypeScript configuration
 └── next.config.mjs       # Next.js configuration
-\`\`\`
+
 
 ## Design Justification
 
