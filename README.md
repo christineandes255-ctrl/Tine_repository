@@ -43,18 +43,17 @@ A modern, efficient to-do list application built with Next.js, React, and Tailwi
 
 my-tasks/
 ├── app/
-│   ├── layout.tsx        # Root layout with metadata and fonts
-│   ├── page.tsx          # Main to-do list page
-│   └── globals.css       # Global styles and Tailwind config
+│ ├── layout.tsx # Root layout with metadata and fonts
+│ ├── page.tsx # Main to-do list page
+│ └── globals.css # Global styles and Tailwind config
 ├── components/
-│   └── ui/               # shadcn/ui components (pre-installed)
+│ └── ui/ # shadcn/ui components (pre-installed)
 ├── lib/
-│   └── utils.ts          # Utility functions (cn for class merging)
-├── public/               # Static assets
-├── package.json          # Dependencies
-├── tsconfig.json         # TypeScript configuration
-└── next.config.mjs       # Next.js configuration
-
+│ └── utils.ts # Utility functions (cn for class merging)
+├── public/ # Static assets
+├── package.json # Dependencies
+├── tsconfig.json # TypeScript configuration
+└── next.config.mjs # Next.js configuration
 
 ## Design Justification
 
